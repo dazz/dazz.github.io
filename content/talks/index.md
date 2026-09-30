@@ -6,6 +6,10 @@ showShare: false
 tags: []
 ---
 
+## 2026
+- [Symfony UG Cologne](https://www.meetup.com/sfugcgn) – [Harness Engineering for Existing PHP Codebases](https://www.meetup.com/de-DE/sfugcgn/events/316466319/)
+- [Symfony User Group Berlin](https://www.meetup.com/de-DE/sfugberlin) - [Harness Engineering for Existing PHP Codebases](https://www.meetup.com/de-DE/sfugberlin/events/316352128/)
+
 ## 2025
 - [Symfony UG Cologne](https://www.meetup.com/sfugcgn) – [Running Symfony in a Multi-Process Container](https://www.meetup.com/de-DE/sfugcgn/events/308227980/)
 - [phpday Verona 2025](https://www.phpday.it/) – [Running PHP-Applications in a Multi-Process Container ](https://www.phpday.it/talks_speakers/#Running-PHP-Applications-in-a-Multi-Process-Container)
