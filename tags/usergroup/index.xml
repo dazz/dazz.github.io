@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><?xml-stylesheet href="/feed_style.xsl" type="text/xsl"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="https://www.rssboard.org/media-rss"><channel><title>Usergroup on DazzLog</title><link>https://blog.dazzlog.de/tags/usergroup/</link><description>Recent content in Usergroup on DazzLog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>dazz - [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).</copyright><atom:link href="https://blog.dazzlog.de/tags/usergroup/index.xml" rel="self" type="application/rss+xml"/><icon>https://blog.dazzlog.de/logo.svg</icon><item><title>talks</title><link>https://blog.dazzlog.de/talks/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://blog.dazzlog.de/talks/</guid><description><![CDATA[<h2 id="2026">2026</h2>
+<ul>
+<li><a href="https://live.symfony.com/2026-warsaw-con/">SymfonyCon Warzawa 2026</a> - <a href="https://live.symfony.com/2026-warsaw-con/schedule/green-is-not-done">Green is not done</a> | <a href="https://speakerdeck.com/dazz/green-is-not-done">Slides</a></li>
+<li><a href="https://www.meetup.com/sfugcgn">Symfony UG Cologne</a> – <a href="https://www.meetup.com/de-DE/sfugcgn/events/316466319/">Harness Engineering for Existing PHP Codebases</a></li>
+<li><a href="https://www.meetup.com/de-DE/sfugberlin">Symfony User Group Berlin</a> - <a href="https://www.meetup.com/de-DE/sfugberlin/events/316352128/">Harness Engineering for Existing PHP Codebases</a></li>
+</ul>
+<h2 id="2025">2025</h2>
+<ul>
+<li><a href="https://www.meetup.com/sfugcgn">Symfony UG Cologne</a> – <a href="https://www.meetup.com/de-DE/sfugcgn/events/308227980/">Running Symfony in a Multi-Process Container</a></li>
+<li><a href="https://www.phpday.it/">phpday Verona 2025</a> – <a href="https://www.phpday.it/talks_speakers/#Running-PHP-Applications-in-a-Multi-Process-Container">Running PHP-Applications in a Multi-Process Container</a></li>
+<li><a href="https://live.symfony.com/2025-berlin/">SymfonyLive Berlin 2025</a> – <a href="https://live.symfony.com/2025-berlin/schedule/running-symfony-in-a-multi-process-container">Running Symfony in a Multi-Process Container</a></li>
+</ul>
+<h2 id="2024">2024</h2>
+<ul>
+<li><a href="https://live.symfony.com/2024-vienna-con/">SymfonyCon Vienna 2024</a> – <a href="https://live.symfony.com/2024-vienna-con/schedule/running-symfony-in-a-multi-process-container">Running Symfony in a Multi-Process
+Container</a> | <a href="https://speakerdeck.com/dazz/running-symfony-in-multi-process-containers">Slides</a></li>
+<li><a href="https://phpdd.org/">#PHPDD24</a> – <a href="https://phpdd.org/#speaker-7">Running PHP-Applications in a Multi-Process Container</a> | <a href="https://www.youtube.com/watch?v=fvC13yac2N8"></a></li>
+<li><a href="https://www.meetup.com/de-DE/sfugberlin">Symfony User Group Berlin</a> - <a href="https://www.meetup.com/de-DE/sfugberlin/events/303072411">s6-overlay: Symfony in a Multi-Process container</a></li>
+</ul>
+<h2 id="2023">2023</h2>
+<ul>
+<li><a href="https://live.symfony.com/2023-brussels-con/">SymfonyCon Brussels 2023</a> – <a href="https://live.symfony.com/account/replay/video/877">From Chaos to Control: Exception Handling in Symfony</a></li>
+<li><a href="https://live.symfony.com/2023-berlin/">SymfonyLive Berlin 2023</a> – <a href="https://speakerdeck.com/dazz/von-chaos-zu-kontrolle-exception-handling-in-symfony">Von Chaos zu Kontrolle: Exception Handling in
+Symfony</a></li>
+<li><a href="https://www.meetup.com/de-DE/sfugberlin">Symfony User Group Berlin</a> - <a href="https://www.meetup.com/de-DE/sfugberlin/events/296791213">From Chaos to Control: Exception Handling in Symfony</a></li>
+</ul>
+<h2 id="2018">2018</h2>
+<ul>
+<li><a href="https://live.symfony.com/2018-berlin/">SymfonyLive Berlin 2018</a> – Wie man Dinge gut benennt | <a href="https://speakerdeck.com/dazz/wie-man-dinge-gut-benennt">Slides</a> | <a href="https://www.youtube.com/watch?v=MP68H0c6VgI"></a> | <a href="https://www.youtube.com/watch?v=VB-38COTgrg"></a></li>
+</ul>
+<h2 id="2015">2015</h2>
+<ul>
+<li>PHPUK15 – <a href="https://speakerdeck.com/dazz/naming-things">Naming things – The art of writing meaningful code</a></li>
+</ul>
+<h2 id="2014">2014</h2>
+<ul>
+<li><a href="https://www.bephpug.de/">BePhpUg</a> – <a href="https://speakerdeck.com/dazz/nomen-est-omen-naming-things-considered-hard">Nomen est Omen - Naming things considered hard</a></li>
+</ul>
+<h2 id="2013">2013</h2>
+<ul>
+<li><a href="https://www.bephpug.de/">BePhpUg</a> - <a href="https://speakerdeck.com/dazz/validating-json-with-json-schema">JSON Schema - Validating JSON</a></li>
+</ul>
+]]></description></item></channel></rss>

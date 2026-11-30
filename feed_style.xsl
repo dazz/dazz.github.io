@@ -9,7 +9,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
         <meta charset="UTF-8"/>
         
-        <link type="text/css" rel="stylesheet" href="https://blog.dazzlog.de/css/styles.01ffa93f94c51c259a36283f13983e7cf659d076cfedcfb51a0007f6e95eaaf7334e9953fa24c10d17ce019fa0e987f7567e8806f40ee241c8c6e795d86a1739.css" integrity="sha512-Af+pP5TFHCWaNig/E5g+fPZZ0HbP7c+1GgAH9uleqvczTplT+iTBDRfOAZ+g6Yf3Vn6IBvQO4kHIxueV2GoXOQ==" />
+        <link type="text/css" rel="stylesheet" href="https://blog.dazzlog.de/css/styles.eae819b92bb7db733848f116b457babb48529199547c140bbd0c4792f210a837937f16a99a0734d7beafd8ae995f697994b367847a136798f4a9158aa38d7205.css" integrity="sha512-6ugZuSu323M4SPEWtFe6u0hSkZlUfBQLvQxHkvIQqDeTfxapmgc0176v2K6ZX2l5lLNnhHoTZ5j0qRWKo41yBQ==" />
         <style>
           .aboutfeeds {
             margin: 24px 0; padding: 12px;
