@@ -3,6 +3,7 @@ title: "Coding Agents Don't Scale Teams"
 date: 2026-09-18T09:00:00+01:00
 tags: [ai, workflow, guardrails, software-development, dim factory, software factory]
 image: hero.png
+aliases: [/posts/2026-09-11_coding-agents-dont-scale-teams/]
 toc: false
 ---
 
